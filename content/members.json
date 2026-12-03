@@ -16,25 +16,35 @@
     "role": "テクニカルディレクター",
     "squad": "TECHNICAL DIRECTOR",
     "year": "生産工学部 2年",
-    "photo": "/uploads/1796263576336-S__35168272_0.png"
+    "photo": "/uploads/1796263702420-S__35168272_0.png"
+  },
+  {
+    "id": "m3",
+    "name": "君塚 航惺",
+    "reading": "KOUSEI KIMIDUKA",
+    "role": "トラックエンジニア",
+    "squad": "TRACK ENGINEER",
+    "year": "生産工学部 3年",
+    "photo": "/uploads/1796263788537-S__35168274.png",
+    "photoOffsetY": -10
   },
   {
     "id": "m5",
     "name": "佐藤　考栄",
-    "reading": "KOUEI SATOU",
+    "reading": "KOUEI SATO",
     "role": "パワートレイン班 リーダー",
     "squad": "POWERTRAIN",
     "year": "生産工学部 2年",
-    "photo": "/uploads/1796263544637-S__35168278.png"
+    "photo": "/uploads/1796263841615-S__35168278.png"
   },
   {
     "id": "m1787888189086",
     "name": "白山　恵吾",
     "reading": "KEIGO SHIRAYAMA",
     "role": "フレーム班リーダー",
-    "squad": "FRAME",
+    "squad": "Frame",
     "year": "生産工学部2年",
-    "photo": "/uploads/1796263451941-S__35168271_0.png"
+    "photo": "/uploads/1796263886951-S__35168271_0.png"
   },
   {
     "id": "m1787888505902",
@@ -43,7 +53,7 @@
     "role": "サスペンション班リーダー",
     "squad": "SUSPENTION",
     "year": "生産工学部2年",
-    "photo": "/uploads/1796263444361-S__35168276.png"
+    "photo": "/uploads/1796263903575-S__35168276.png"
   },
   {
     "id": "m6",
@@ -53,15 +63,6 @@
     "squad": "COCKPIT",
     "year": "生産工学部 2年",
     "photo": "/uploads/1788274036205-S__31350803.png"
-  },
-  {
-    "id": "m1796263188818",
-    "name": "君塚　航惺",
-    "reading": "KOUSEI KIMIDUKA",
-    "role": "トラックエンジニア",
-    "squad": "POWERTRAIN",
-    "year": "生産工学部3年",
-    "photo": "/uploads/1796263363606-S__35168274.png"
   },
   {
     "id": "m7",
